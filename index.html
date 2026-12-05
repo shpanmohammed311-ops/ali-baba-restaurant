@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="author" content="Mohammed Ahmed mohy">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ali Baba | Taste the Magic</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap');
+:root{--night:#171b18;--green:#263e31;--gold:#f4bd55;--cream:#fff8ed;--muted:#756f66}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--night);font-family:Poppins,Arial,sans-serif}
+header{position:sticky;top:0;z-index:10;background:#171b18ed;color:white;padding:16px 7%;display:flex;justify-content:space-between;align-items:center;gap:18px}
+.logo{font-size:25px;font-weight:900;letter-spacing:-1px}.logo span{color:var(--gold)}
+nav{display:flex;gap:24px;flex-wrap:wrap}nav a{color:#eee;text-decoration:none;font-size:13px;font-weight:600}nav a:hover{color:var(--gold)}
+.hero{min-height:510px;padding:65px 7%;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:35px;background:radial-gradient(circle at 78% 45%,#516b4d 0,#263e31 38%,#171b18 75%);color:white;overflow:hidden}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;font-weight:800}
+h1{font-size:clamp(42px,6vw,75px);line-height:1.05;margin:18px 0}h1 span{color:var(--gold)}
+.hero p{color:#d5d7d0;line-height:1.9;max-width:480px;font-size:15px}
+.cta{display:inline-block;margin-top:17px;background:var(--gold);color:#201c14;padding:13px 23px;border-radius:30px;text-decoration:none;font-weight:800;font-size:13px}
+.hero-art{height:340px;border-radius:48% 52% 45% 55%;background:linear-gradient(145deg,#f5c76f,#b95a2c);display:grid;place-items:center;box-shadow:0 25px 70px #0006;position:relative;transform:rotate(3deg)}
+.hero-art:before{content:"";position:absolute;inset:18px;border:1px solid #fff8;border-radius:inherit}
+.hero-food{font-size:150px;filter:drop-shadow(0 20px 12px #542b1e77);transform:rotate(-3deg)}
+.section{padding:65px 7%}.section-title{text-align:center;margin-bottom:30px}.section-title small{color:#b16b27;font-weight:800;letter-spacing:3px}.section-title h2{font-size:34px;margin:8px 0}.section-title p{color:var(--muted);margin:0}
+.filters{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:28px 0}
+.filter{border:1px solid #e5dac8;background:white;padding:9px 18px;border-radius:30px;cursor:pointer;font:inherit;font-size:13px;font-weight:700}.filter.active,.filter:hover{background:var(--green);color:white;border-color:var(--green)}
+.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.item{background:white;border:1px solid #eee4d6;border-radius:22px;padding:15px;box-shadow:0 9px 25px #33200b0a;transition:.2s}.item:hover{transform:translateY(-6px);box-shadow:0 16px 35px #33200b17}
+.food{height:155px;background:linear-gradient(135deg,#fff0d9,#f7dfbb);border-radius:15px;display:grid;place-items:center;font-size:78px}
+.item h3{margin:14px 0 5px;font-size:18px}.desc{font-size:12px;color:var(--muted);line-height:1.7;min-height:42px;margin:0 0 14px}
+.item-bottom{display:flex;justify-content:space-between;align-items:center}.price{font-weight:800;color:var(--green);font-size:17px}.add{border:0;background:var(--green);color:white;border-radius:10px;padding:9px 13px;font-weight:700;cursor:pointer}.add:hover{background:#3d624b}
+.story{background:#eae3d4;display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.story-art{min-height:230px;border-radius:25px;background:var(--green);display:grid;place-items:center;font-size:105px}.story h2{font-size:32px;margin:8px 0}.story p{color:#615d55;line-height:1.9;font-size:14px}
+footer{background:var(--night);color:white;padding:35px 7%;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer p{color:#c2c8bf;font-size:12px;margin:6px 0}
+.cart{position:fixed;bottom:18px;right:18px;z-index:12;background:var(--gold);color:#211b10;padding:12px 17px;border-radius:15px;font-size:13px;font-weight:800;box-shadow:0 8px 25px #0003}
+@media(max-width:760px){header{padding:14px 5%}.hero{grid-template-columns:1fr;padding:48px 6%;text-align:center}.hero p{margin:auto}.hero-art{height:250px;max-width:350px;width:100%;margin:auto}.hero-food{font-size:115px}.menu-grid{grid-template-columns:repeat(2,1fr)}.story{grid-template-columns:1fr}.story-art{min-height:180px}}
+@media(max-width:520px){nav{gap:12px}nav a{font-size:11px}.menu-grid{grid-template-columns:1fr}.section{padding:48px 5%}.food{height:175px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">ALI <span>BABA</span> ✦</div>
+  <nav><a href="#home">HOME</a><a href="#menu">MENU</a><a href="#story">OUR STORY</a><a href="#contact">CONTACT</a></nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div>
+    <div class="eyebrow">A LITTLE MAGIC IN EVERY BITE</div>
+    <h1>Discover the<br><span>Magic of Taste.</span></h1>
+    <p>Welcome to Ali Baba, where bold flavors meet fresh ingredients. Explore delicious favorites, made with passion and served with a little extra magic.</p>
+    <a class="cta" href="#menu">EXPLORE OUR MENU&nbsp; ↗</a>
+  </div>
+  <div class="hero-art"><div class="hero-food">🍔</div></div>
+</section>
+
+<section class="section" id="menu">
+  <div class="section-title"><small>MADE TO MAKE YOU SMILE</small><h2>Our Delicious Menu</h2><p>Freshly made. Full of flavor. Always satisfying.</p></div>
+  <div class="filters">
+    <button class="filter active" data-filter="all">All Items</button>
+    <button class="filter" data-filter="burgers">Burgers</button>
+    <button class="filter" data-filter="pizza">Pizza</button>
+    <button class="filter" data-filter="sides">Sides</button>
+    <button class="filter" data-filter="drinks">Drinks</button>
+  </div>
+  <div class="menu-grid">
+    <article class="item" data-category="burgers"><div class="food">🍔</div><h3>Ali Baba Special</h3><p class="desc">Our signature burger with a juicy patty, cheddar, crisp lettuce and secret sauce.</p><div class="item-bottom"><span class="price">EGP 155</span><button class="add">+ Add</button></div></article>
+    <article class="item" data-category="burgers"><div class="food">🍔</div><h3>Double Trouble</h3><p class="desc">Two grilled beef patties, double cheese and a rich smoky sauce.</p><div class="item-bottom"><span class="price">EGP 185</span><button class="add">+ Add</button></div></article>
+    <article class="item" data-category="pizza"><div class="food">🍕</div><h3>Golden Margherita</h3><p class="desc">Classic tomato sauce, mozzarella and fresh basil on golden crust.</p><div class="item-bottom"><span class="price">EGP 135</span><button class="add">+ Add</button></div></article>
+    <article class="item" data-category="pizza"><div class="food">🍕</div><h3>Royal Mix Pizza</h3><p class="desc">A royal mix of cheese, vegetables and delicious signature toppings.</p><div class="item-bottom"><span class="price">EGP 175</span><button class="add">+ Add</button></div></article>
+    <article class="item" data-category="sides"><div class="food">🍟</div><h3>Magic Fries</h3><p class="desc">Crispy golden fries tossed with our special seasoning.</p><div class="item-bottom"><span class="price">EGP 55</span><button class="add">+ Add</button></div></article>
+    <article class="item" data-category="sides"><div class="food">🧀</div><h3>Cheese Bites</h3><p class="desc">Crunchy bites filled with warm, stretchy melted cheese.</p><div class="item-bottom"><span class="price">EGP 75</span><button class="add">+ Add</button></div></article>
+    <article class="item" data-category="drinks"><div class="food">🥤</div><h3>Choco Dream</h3><p class="desc">A thick and creamy chocolate milkshake topped with chocolate goodness.</p><div class="item-bottom"><span class="price">EGP 65</span><button class="add">+ Add</button></div></article>
+    <article class="item" data-category="drinks"><div class="food">🍋</div><h3>Fresh Mint Lemonade</h3><p class="desc">Fresh lemon and cool mint for the perfect refreshing finish.</p><div class="item-bottom"><span class="price">EGP 45</span><button class="add">+ Add</button></div></article>
+    <article class="item" data-category="drinks"><div class="food">☕</div><h3>Ice Coffee</h3><p class="desc">Smooth chilled coffee with milk and a touch of sweetness.</p><div class="item-bottom"><span class="price">EGP 60</span><button class="add">+ Add</button></div></article>
+  </div>
+</section>
+
+<section class="section story" id="story">
+  <div class="story-art">🧞‍♂️✨</div>
+  <div><div class="eyebrow">THE STORY BEHIND THE FLAVOR</div><h2>More Than Just a Meal.</h2><p>At Ali Baba, we believe great food brings people together. Our kitchen is all about fresh ingredients, generous flavors and memorable moments. Come hungry, leave happy!</p><a class="cta" href="#contact">COME SAY HELLO</a></div>
+</section>
+</main>
+
+<div class="cart">🛒 CART: <span id="count">0</span> ITEMS</div>
+<footer id="contact">
+  <div><div class="logo">ALI <span>BABA</span> ✦</div><p>Big flavor. Good vibes. Every single day.</p></div>
+  <div><strong>CONTACT US</strong><p>Phone: +20 100 000 0000</p><p>Address: Add your restaurant address here</p></div>
+  <div><strong>OPENING HOURS</strong><p>Daily: 12:00 PM – 12:00 AM</p><p>© 2026 Ali Baba Restaurant</p></div>
+</footer>
+<script>
+const filters=document.querySelectorAll('.filter'),items=document.querySelectorAll('.item');
+filters.forEach(btn=>btn.addEventListener('click',()=>{
+  filters.forEach(f=>f.classList.remove('active'));btn.classList.add('active');
+  items.forEach(item=>item.hidden=btn.dataset.filter!=='all'&&item.dataset.category!==btn.dataset.filter);
+}));
+let count=0;
+document.querySelectorAll('.add').forEach(btn=>btn.addEventListener('click',()=>{
+  count++;document.getElementById('count').textContent=count;
+  const old=btn.textContent;btn.textContent='✓ Added';setTimeout(()=>btn.textContent=old,850);
+}));
+</script>
+</body>
+</html>
